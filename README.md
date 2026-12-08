@@ -16,8 +16,3 @@ The operating system for the thought process.
 
 - [Epic Universe Correlation Pipeline — Clean Reasoning Summary](docs/Epic_Universe_Correlation_Pipeline.md)  
   Structured analysis of multi-layer temporal correlation (presence, Spotify, MIDI conversion, movement/stillness) applied to a nighttime fountain/light show. Includes synthetic efficacy test, Spotify-vs-scheduled comparison, and correlation vs. causation limits. Full PDF with charts available on request.
-
-## Copyright / License
-Copyright (c) 2026 Caitlyn Connor Randels. All rights reserved.
-
-Viewing and interacting with the site at https://ccrandels.com/ is permitted. Copying, modifying, redistributing, or reusing the code, design, data, or concepts (including Oroboro, Orb logic, Unified System, and RMF) without written permission is prohibited.
